@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">NASA Viewer</string>
+    <string name="search">Search</string>
+    <string name="favourites">Favourites</string>
+    <string name="home">Home</string>
+    <string name="about">About</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="help">Help</string>
+    <string name="title_label">Title: %1$s</string>
+    <string name="date_label">Date: %1$s</string>
+    <string name="explanation_label">Explanation: %1$s</string>
+    <string name="url_label">URL: %1$s</string>
+    <string name="hdurl_label">HD URL: %1$s</string>
+    <string name="toast_success">Data loaded successfully</string>
+    <string name="snackbar_error">Failed to load data. Check your internet connection.</string>
+    <string name="delete_confirm_title">Delete Item</string>
+    <string name="delete_confirm_message">Are you sure you want to delete this item from favourites?</string>
+    <string name="help_search">Pick a date and click Search to see the NASA Astronomy Picture of the Day. You can save it to your favourites.</string>
+    <string name="help_favourites">This list shows your saved items. Tap to view details, long press to delete.</string>
+    <string name="help_home">Welcome to NASA Viewer! Use the navigation drawer to explore.</string>
+    <string name="help_about">Information about the application and the developer.</string>
+    <string name="version">Version 1.0</string>
+    <string name="no_favourites">No favourites saved yet.</string>
+    <string name="last_searched">Last searched date: %1$s</string>
+    <string name="welcome_message">Welcome to the NASA Viewer App!</string>
+    <string name="student_name">Student: John Doe</string>
+    <string name="app_description">An application to view and save NASA\'s Astronomy Picture of the Day.</string>
+    <string name="nav_header_title">NASA Exploration</string>
+    <string name="nav_header_subtitle">apod@nasa.gov</string>
+</resources>
