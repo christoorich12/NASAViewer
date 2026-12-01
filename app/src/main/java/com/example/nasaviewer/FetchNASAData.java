@@ -59,7 +59,7 @@ public class FetchNASAData extends AsyncTask<String, Integer, String> {
     @Override
     protected String doInBackground(String... params) {
         String date = params[0];
-        String apiKey = "DgPLcIlnmN0Cwrzcg3e9NraFaYLIDI68Ysc6Zh3d";
+        String apiKey = "DEMO_KEY";
         String urlString = "https://api.nasa.gov/planetary/apod?api_key=" + apiKey + "&date=" + date;
 
         HttpURLConnection urlConnection = null;
